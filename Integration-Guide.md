@@ -8,3 +8,4 @@ Major experiments at CERN have their own CVMFS repository, so if you are at CERN
 
 ## Step 2 - Write a bootstrap
 
+Your bootstrap is an "init" script that will be called when the environment is ready for your job agent to start. You will be running in a full SLC6 distribution (CernVM 3.0 Flavor) with just the network started. If you need any additional service (ex. crond) you will have to start it yourself.
