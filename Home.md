@@ -1,4 +1,4 @@
 Welcome to the DumbQ wiki!
 
 If you just learned about this project you might want to start from:
-* [Integration Guide]
+* [[Integration Guide]]
